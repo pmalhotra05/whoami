@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IBM Interview | Image‑Only Deck</title>
+  <meta name="description" content="Modern, minimal, image-only interview deck (titles only) with IBM-inspired styling." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <main id="deck" aria-label="Presentation">
+    <section class="slide" data-steps="1">
+      <header class="slide-header"><div class="accent"></div>
+        <h1 class="title">From Basketball Courts to Data Analytics — Prisha Malhotra</h1>
+      </header>
+      <div class="content">
+        <div class="triptych">
+          <figure class="card"><img src="assets/hook_basketball.png" alt="" /></figure>
+          <figure class="card"><img src="assets/hook_analytics.png" alt="" /></figure>
+          <figure class="card"><img src="assets/hook_network.png" alt="" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-steps="1">
+      <header class="slide-header"><div class="accent"></div>
+        <h1 class="title">Tell Us About Your Whole Self</h1>
+      </header>
+      <div class="content">
+        <div class="mosaic">
+          <figure class="card"><img src="assets/whole_self.svg" alt="" /></figure>
+          <figure class="card"><img src="assets/s03_img01.jpg" alt="" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-steps="5">
+      <header class="slide-header"><div class="accent"></div>
+        <h1 class="title">A Global Perspective</h1>
+      </header>
+
+      <div class="content">
+        <div class="map-wrap card">
+          <svg id="globe" viewBox="0 0 1200 520" role="img" aria-label="">
+            <defs>
+              <linearGradient id="mapGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0f62fe" stop-opacity="0.18"/>
+                <stop offset="55%" stop-color="#42be65" stop-opacity="0.10"/>
+                <stop offset="100%" stop-color="#8a3ffc" stop-opacity="0.12"/>
+              </linearGradient>
+              <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="6" result="b"/>
+                <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+              <linearGradient id="journey" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0f62fe" stop-opacity="0.95"/>
+                <stop offset="55%" stop-color="#42be65" stop-opacity="0.75"/>
+                <stop offset="100%" stop-color="#8a3ffc" stop-opacity="0.65"/>
+              </linearGradient>
+            </defs>
+
+            <rect x="20" y="20" width="1160" height="480" rx="28" fill="#0f131a" stroke="#2a2a2a"/>
+            <rect x="40" y="40" width="1120" height="440" rx="22" fill="#0b2236" opacity="0.90"/>
+
+            <!-- atlas grid -->
+            <g opacity="0.10" stroke="#ffffff" stroke-width="1">
+              <line x1="80" y1="60" x2="80" y2="460"/><line x1="160" y1="60" x2="160" y2="460"/><line x1="240" y1="60" x2="240" y2="460"/><line x1="320" y1="60" x2="320" y2="460"/><line x1="400" y1="60" x2="400" y2="460"/><line x1="480" y1="60" x2="480" y2="460"/><line x1="560" y1="60" x2="560" y2="460"/><line x1="640" y1="60" x2="640" y2="460"/><line x1="720" y1="60" x2="720" y2="460"/><line x1="800" y1="60" x2="800" y2="460"/><line x1="880" y1="60" x2="880" y2="460"/><line x1="960" y1="60" x2="960" y2="460"/><line x1="1040" y1="60" x2="1040" y2="460"/><line x1="1120" y1="60" x2="1120" y2="460"/>
+              <line x1="60" y1="100" x2="1140" y2="100"/><line x1="60" y1="180" x2="1140" y2="180"/><line x1="60" y1="260" x2="1140" y2="260"/><line x1="60" y1="340" x2="1140" y2="340"/><line x1="60" y1="420" x2="1140" y2="420"/>
+            </g>
+
+            <!-- continents (stylised, flat) -->
+            <g opacity="0.22" fill="#ffffff" stroke="#ffffff" stroke-opacity="0.18" stroke-width="2">
+              <!-- Americas -->
+              <path d="M180 170 C220 140, 280 135, 320 160 C360 185, 360 240, 325 265 C295 287, 300 330, 340 350 C375 368, 360 420, 305 435 C255 447, 205 420, 210 365 C215 320, 170 290, 175 235 C178 205, 165 190, 180 170 Z"/>
+              <!-- Europe + Africa -->
+              <path d="M520 165 C580 140, 650 150, 690 190 C725 225, 720 265, 680 280 C650 292, 640 318, 660 338 C690 368, 670 410, 620 415 C565 420, 535 385, 550 345 C560 315, 520 295, 500 265 C480 235, 490 190, 520 165 Z"/>
+              <!-- Asia -->
+              <path d="M720 175 C770 145, 860 140, 930 165 C995 188, 1035 230, 1025 270 C1015 308, 965 305, 940 328 C915 352, 945 372, 980 395 C1010 415, 990 445, 935 448 C880 452, 850 430, 825 408 C800 386, 760 372, 740 344 C715 312, 700 235, 720 175 Z"/>
+              <!-- Australia -->
+              <path d="M955 360 C985 338, 1035 350, 1046 382 C1056 412, 1028 442, 996 452 C965 462, 942 420, 955 360 Z"/>
+            </g>
+
+            <!-- step markers -->
+            <g id="steps" filter="url(#softGlow)">
+              <g class="step" data-step="1">
+                <line class="callout" x1="985" y1="372" x2="860" y2="420" />
+                <image class="city-icon" href="assets/icon_melbourne.png" x="814" y="374" width="92" height="92" />
+<circle class="dot" cx="985" cy="372" r="7"/>
+              </g>
+
+              <g class="step" data-step="2">
+                <path class="arc" d="M 985 372 C 940 330, 885 300, 820 285" />
+                <line class="callout" x1="820" y1="285" x2="720" y2="340" />
+                <image class="city-icon" href="assets/icon_singapore.png" x="674" y="294" width="92" height="92" />
+<circle class="dot" cx="820" cy="285" r="7"/>
+              </g>
+
+              <g class="step" data-step="3">
+                <path class="arc" d="M 820 285 C 905 322, 960 350, 1020 360" />
+                <line class="callout" x1="1020" y1="360" x2="1100" y2="360" />
+                <image class="city-icon" href="assets/icon_sydney.png" x="1054" y="314" width="92" height="92" />
+<circle class="dot" cx="1020" cy="360" r="7"/>
+              </g>
+
+              <g class="step" data-step="4">
+                <path class="arc" d="M 1020 360 C 905 250, 740 205, 560 200" />
+                <line class="callout" x1="560" y1="200" x2="450" y2="150" />
+                <image class="city-icon" href="assets/icon_london.png" x="404" y="104" width="92" height="92" />
+<circle class="dot" cx="560" cy="200" r="7"/>
+              </g>
+
+              <g class="step" data-step="5">
+                <path class="arc" d="M 560 200 C 555 206, 550 212, 540 215" />
+                <line class="callout" x1="540" y1="215" x2="450" y2="280" />
+                <image class="city-icon" href="assets/icon_bath.png" x="404" y="234" width="92" height="92" />
+<circle class="dot" cx="540" cy="215" r="7"/>
+              </g>
+            </g>
+
+            <!-- navigation hint (arrows) -->
+            <g opacity="0.85">
+              <circle cx="1130" cy="85" r="18" fill="none" stroke="#ffffff" stroke-width="2"/>
+              <path d="M1112 85 h36" stroke="#ffffff" stroke-width="2"/>
+              <path d="M1130 67 v36" stroke="#ffffff" stroke-width="2"/>
+              <path d="M1116 72 C1125 84, 1125 86, 1116 98" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.8"/>
+              <path d="M1144 72 C1135 84, 1135 86, 1144 98" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.8"/>
+            </g>
+          </svg>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="slide" data-steps="1">
+      <header class="slide-header"><div class="accent"></div>
+        <h1 class="title">The Question That Sparked My Project</h1>
+      </header>
+      <div class="content">
+        <div class="two-col">
+          <figure class="card tall pos-left"><img src="assets/s03_img02.png" alt="" /></figure>
+          <figure class="card tall">
+            <svg viewBox="0 0 900 1200" role="img" aria-label="">
+              <defs>
+                <linearGradient id="traj" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#0f62fe"/>
+                  <stop offset="70%" stop-color="#42be65" stop-opacity="0.9"/>
+                </linearGradient>
+                <filter id="glow2" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="8" result="b"/>
+                  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                </filter>
+              </defs>
+              <rect x="40" y="40" width="820" height="1120" rx="32" fill="#0f131a" stroke="#2a2a2a"/>
+              <!-- shifted slightly for more breathing room on smaller screens -->
+              <g transform="translate(580,270)">
+                <rect x="0" y="0" width="160" height="10" fill="#ffffff" opacity="0.9"/>
+                <circle cx="80" cy="80" r="58" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.9"/>
+                <path d="M22 95 C55 120, 105 120, 138 95" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.7"/>
+              </g>
+              <path d="M150 900 C 260 520, 420 390, 660 350" fill="none" stroke="url(#traj)" stroke-width="10" stroke-linecap="round" filter="url(#glow2)"/>
+              <circle cx="150" cy="900" r="18" fill="#ffffff" opacity="0.95"/>
+              <circle cx="660" cy="350" r="18" fill="#ffffff" opacity="0.95"/>
+              <g opacity="0.25" fill="#ffffff">
+                <circle cx="260" cy="660" r="6"/><circle cx="330" cy="560" r="6"/><circle cx="420" cy="470" r="6"/>
+                <circle cx="520" cy="410" r="6"/><circle cx="610" cy="370" r="6"/>
+              </g>
+            </svg>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-steps="1">
+      <header class="slide-header"><div class="accent"></div>
+        <h1 class="title">Turning a Sports Question into a Data Model</h1>
+      </header>
+      <div class="content">
+        <div class="stack">
+          <figure class="card paper contain"><img src="assets/epq_traj_multi.jpg" alt="" /></figure>
+          <figure class="card contain"><img src="assets/epq_variables_photo.jpg" alt="" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-steps="1">
+      <header class="slide-header"><div class="accent"></div>
+        <h1 class="title">Testing the Model with Real Data</h1>
+      </header>
+      <div class="content">
+        <div class="stack">
+          <figure class="card paper contain"><img src="assets/epq_setup_3d.jpg" alt="" /></figure>
+          <figure class="card contain"><img src="assets/epq_photoshop_annot.jpg" alt="" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-steps="1">
+      <header class="slide-header"><div class="accent"></div>
+        <h1 class="title">What the Data Revealed</h1>
+      </header>
+      <div class="content">
+        <div class="data-grid">
+          <figure class="card paper contain big"><img src="assets/epq_player_scatter.jpg" alt="" /></figure>
+          <div class="stack-right">
+            <figure class="card paper contain"><img src="assets/epq_vmin_vmax_theory.jpg" alt="" /></figure>
+            <figure class="card paper contain"><img src="assets/epq_bar_makes_misses.jpg" alt="" /></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-steps="1">
+      <header class="slide-header"><div class="accent"></div>
+        <h1 class="title">Translating Data into Decisions</h1>
+      </header>
+      <div class="content">
+        <div class="two-col">
+          <figure class="card tall"><img src="assets/client_focus.svg" alt="" /></figure>
+          <figure class="card tall"><img src="assets/decision_dashboard.svg" alt="" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-steps="1">
+      <header class="slide-header"><div class="accent"></div>
+        <h1 class="title">Technology Curiosity — Why IBM</h1>
+      </header>
+      <div class="content">
+        <div class="two-col">
+          <figure class="card tall"><img src="assets/ibm_hybrid_cloud.svg" alt="" /></figure>
+          <figure class="card tall"><img src="assets/ibm_consulting_impact.svg" alt="" /></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-steps="1">
+      <header class="slide-header"><div class="accent"></div>
+        <h1 class="title">Curiosity → Impact</h1>
+      </header>
+      <div class="content">
+        <div class="one">
+          <figure class="card wide"><img src="assets/closing.svg" alt="" /></figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="controls" aria-hidden="false">
+    <button class="icon-btn" id="prev" aria-label="Previous">
+      <svg viewBox="0 0 24 24"><path d="M14.5 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <div class="dots" id="dots"></div>
+
+    <button class="icon-btn" id="next" aria-label="Next">
+      <svg viewBox="0 0 24 24"><path d="M9.5 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <button class="icon-btn" id="fs" aria-label="Fullscreen">
+      <svg viewBox="0 0 24 24">
+        <path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

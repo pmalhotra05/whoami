@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <!-- Background gradient -->
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071A3A"/>
+      <stop offset="0.55" stop-color="#0A2C2B"/>
+      <stop offset="1" stop-color="#07112A"/>
+    </linearGradient>
+
+    <!-- Soft glow for lines -->
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Clip to rounded card -->
+    <clipPath id="cardClip">
+      <rect x="60" y="60" width="1480" height="780" rx="70" ry="70"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="60" y="60" width="1480" height="780" rx="70" ry="70" fill="url(#bg)"/>
+
+  <!-- Stars (clipped) -->
+  <g clip-path="url(#cardClip)" opacity="0.9">
+    <!-- a small, tasteful starfield -->
+    <g fill="#EAF2FF" opacity="0.55">
+      <circle cx="180" cy="140" r="2"/><circle cx="260" cy="210" r="1.5"/><circle cx="360" cy="120" r="1.2"/>
+      <circle cx="520" cy="180" r="1.6"/><circle cx="640" cy="110" r="1.2"/><circle cx="740" cy="220" r="1.4"/>
+      <circle cx="980" cy="150" r="1.6"/><circle cx="1120" cy="110" r="1.2"/><circle cx="1320" cy="190" r="1.5"/>
+      <circle cx="1450" cy="130" r="1.2"/><circle cx="1520" cy="260" r="1.3"/><circle cx="1180" cy="260" r="1.2"/>
+      <circle cx="900" cy="320" r="1.3"/><circle cx="760" cy="330" r="1.2"/><circle cx="520" cy="320" r="1.4"/>
+      <circle cx="300" cy="350" r="1.2"/><circle cx="160" cy="290" r="1.3"/><circle cx="220" cy="430" r="1.2"/>
+      <circle cx="420" cy="520" r="1.3"/><circle cx="660" cy="540" r="1.2"/><circle cx="840" cy="520" r="1.4"/>
+      <circle cx="1080" cy="560" r="1.2"/><circle cx="1320" cy="520" r="1.4"/><circle cx="1480" cy="610" r="1.2"/>
+      <circle cx="1520" cy="740" r="1.4"/><circle cx="1380" cy="760" r="1.2"/><circle cx="1200" cy="720" r="1.3"/>
+      <circle cx="980" cy="770" r="1.2"/><circle cx="820" cy="740" r="1.4"/><circle cx="620" cy="780" r="1.2"/>
+      <circle cx="440" cy="720" r="1.3"/><circle cx="240" cy="780" r="1.2"/><circle cx="160" cy="650" r="1.4"/>
+      <circle cx="320" cy="610" r="1.2"/><circle cx="520" cy="650" r="1.2"/><circle cx="740" cy="640" r="1.2"/>
+      <circle cx="940" cy="640" r="1.2"/><circle cx="1140" cy="650" r="1.2"/><circle cx="1340" cy="660" r="1.2"/>
+    </g>
+  </g>
+
+  <!-- Grid lines -->
+  <g stroke="#EAF2FF" stroke-opacity="0.35" stroke-width="6" filter="url(#softGlow)">
+    <line x1="800" y1="150" x2="800" y2="750"/>
+    <line x1="140" y1="450" x2="1460" y2="450"/>
+  </g>
+
+  <!-- Global icon style -->
+  <g stroke="#EAF2FF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)">
+
+    <!-- (1) Basketball: top-left quadrant center (400, 270) -->
+    <g transform="translate(400 270)">
+      <circle cx="0" cy="0" r="150"/>
+      <line x1="0" y1="-150" x2="0" y2="150"/>
+      <line x1="-150" y1="0" x2="150" y2="0"/>
+      <!-- side arcs -->
+      <path d="M -150 0 C -95 -110, -35 -155, 0 -150" />
+      <path d="M -150 0 C -95 110, -35 155, 0 150" />
+      <path d="M 150 0 C 95 -110, 35 -155, 0 -150" />
+      <path d="M 150 0 C 95 110, 35 155, 0 150" />
+    </g>
+
+    <!-- (2) Reading / Book: top-right quadrant center (1200, 270) -->
+    <g transform="translate(1200 270)">
+      <!-- outer book -->
+      <path d="M -170 -120
+               C -90 -150, -30 -150, 0 -120
+               C 30 -150, 90 -150, 170 -120
+               L 170 120
+               C 90 90, 30 90, 0 120
+               C -30 90, -90 90, -170 120
+               Z"/>
+      <!-- spine crease -->
+      <path d="M 0 -120 L 0 120" stroke-opacity="0.55"/>
+      <!-- text lines -->
+      <line x1="-120" y1="-55" x2="-45" y2="-55" stroke-opacity="0.75"/>
+      <line x1="-120" y1="-10" x2="-60" y2="-10" stroke-opacity="0.65"/>
+      <line x1="-120" y1="35" x2="-55" y2="35" stroke-opacity="0.55"/>
+
+      <line x1="45" y1="-55" x2="120" y2="-55" stroke-opacity="0.75"/>
+      <line x1="60" y1="-10" x2="120" y2="-10" stroke-opacity="0.65"/>
+      <line x1="55" y1="35" x2="120" y2="35" stroke-opacity="0.55"/>
+    </g>
+
+    <!-- (3) Globe: bottom-left quadrant center (400, 630) -->
+    <g transform="translate(400 630)">
+      <circle cx="0" cy="0" r="150"/>
+      <!-- equator -->
+      <line x1="-150" y1="0" x2="150" y2="0"/>
+      <!-- latitudes -->
+      <path d="M -130 -55 C -70 -95, 70 -95, 130 -55" stroke-opacity="0.6"/>
+      <path d="M -130 55  C -70 95, 70 95, 130 55" stroke-opacity="0.6"/>
+      <!-- longitudes -->
+      <path d="M 0 -150 C -65 -95, -65 95, 0 150" stroke-opacity="0.6"/>
+      <path d="M 0 -150 C 65 -95, 65 95, 0 150" stroke-opacity="0.6"/>
+    </g>
+
+    <!-- (4) Statistics: bottom-right quadrant center (1200, 630) -->
+    <g transform="translate(1200 630)">
+      <!-- baseline -->
+      <line x1="-190" y1="150" x2="190" y2="150"/>
+      <!-- bars -->
+      <rect x="-150" y="70" width="70" height="80" rx="8"/>
+      <rect x="-55"  y="25" width="70" height="125" rx="8"/>
+      <rect x="40"   y="-15" width="70" height="165" rx="8"/>
+      <rect x="135"  y="-55" width="70" height="205" rx="8"/>
+      <!-- trend line -->
+      <path d="M -160 55 L -20 -5 L 85 -40 L 210 -95" />
+      <circle cx="-160" cy="55" r="16" fill="none"/>
+      <circle cx="-20"  cy="-5" r="16" fill="none"/>
+      <circle cx="85"   cy="-40" r="16" fill="none"/>
+      <circle cx="210"  cy="-95" r="16" fill="none"/>
+    </g>
+
+  </g>
+
+  <!-- subtle card border -->
+  <rect x="60" y="60" width="1480" height="780" rx="70" ry="70"
+        stroke="#EAF2FF" stroke-opacity="0.18" stroke-width="4" fill="none"/>
+</svg>

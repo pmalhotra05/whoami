@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f62fe" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#42be65" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8a3ffc" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f62fe" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#42be65" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8a3ffc" stop-opacity="0.75"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#0b0f14"/>
+  <rect x="90" y="90" width="1420" height="820" rx="36" fill="#0f131a" stroke="#2a2a2a"/>
+  <rect x="90" y="90" width="1420" height="820" rx="36" fill="url(#bg)" opacity="0.9"/>
+
+  <!-- carbon-ish dots -->
+  <g opacity="0.10" fill="#ffffff">
+    <circle cx="180" cy="180" r="2"/><circle cx="260" cy="180" r="2"/><circle cx="340" cy="180" r="2"/><circle cx="420" cy="180" r="2"/>
+    <circle cx="180" cy="260" r="2"/><circle cx="260" cy="260" r="2"/><circle cx="340" cy="260" r="2"/><circle cx="420" cy="260" r="2"/>
+  </g>
+
+  <!-- cloud -->
+  <g filter="url(#glow)" opacity="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M650 640 H1040
+             C1120 640 1180 580 1180 505
+             C1180 435 1125 380 1055 380
+             C1030 285 945 225 855 245
+             C795 195 705 210 665 270
+             C585 275 520 340 520 420
+             C460 445 420 505 440 565
+             C460 615 515 640 580 640
+             Z"
+          stroke="#ffffff" stroke-opacity="0.65" stroke-width="12"/>
+    <path d="M615 640 H1040" stroke="url(#accent)" stroke-width="12" opacity="0.70"/>
+  </g>
+
+  <!-- service nodes inside cloud -->
+  <g filter="url(#glow)" opacity="0.92">
+    <rect x="655" y="415" width="130" height="90" rx="18" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="815" y="415" width="130" height="90" rx="18" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="975" y="415" width="130" height="90" rx="18" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="735" y="525" width="150" height="90" rx="18" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="915" y="525" width="150" height="90" rx="18" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)"/>
+
+    <!-- tiny glyphs -->
+    <g stroke="#ffffff" stroke-opacity="0.65" stroke-width="8" fill="none" stroke-linecap="round">
+      <path d="M690 460 H750" opacity="0.55"/>
+      <path d="M850 460 H910" opacity="0.55"/>
+      <path d="M1010 460 H1070" opacity="0.55"/>
+      <path d="M770 570 H850" opacity="0.55"/>
+      <path d="M950 570 H1030" opacity="0.55"/>
+    </g>
+  </g>
+
+  <!-- on‑prem (server) -->
+  <g filter="url(#glow)" opacity="0.95" stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="240" y="560" width="240" height="220" rx="26" opacity="0.60"/>
+    <path d="M260 625 H460" opacity="0.35"/>
+    <path d="M260 690 H460" opacity="0.35"/>
+    <path d="M260 755 H460" opacity="0.35"/>
+    <circle cx="290" cy="595" r="6" fill="#ffffff" opacity="0.45" stroke="none"/>
+    <circle cx="290" cy="660" r="6" fill="#ffffff" opacity="0.35" stroke="none"/>
+    <circle cx="290" cy="725" r="6" fill="#ffffff" opacity="0.30" stroke="none"/>
+  </g>
+
+  <!-- security (shield) -->
+  <g filter="url(#glow)" opacity="0.95" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1320 575 L1400 605 V690
+             C1400 760 1350 805 1320 820
+             C1290 805 1240 760 1240 690 V605 Z"
+          stroke="#ffffff" stroke-opacity="0.65" stroke-width="12"/>
+    <path d="M1285 700 L1310 725 L1360 670" stroke="url(#accent)" stroke-width="14" opacity="0.95"/>
+  </g>
+
+  <!-- connections -->
+  <g filter="url(#glow)" opacity="0.70" stroke="url(#accent)" stroke-width="8" fill="none" stroke-linecap="round">
+    <path d="M480 670 C 560 640, 620 610, 680 585" />
+    <path d="M1180 585 C 1220 610, 1250 635, 1265 660" />
+  </g>
+
+  <!-- IBM-ish stripes (abstract) -->
+  <g opacity="0.18" fill="#0f62fe">
+    <rect x="1240" y="160" width="240" height="10" rx="5"/>
+    <rect x="1240" y="182" width="240" height="10" rx="5"/>
+    <rect x="1240" y="204" width="240" height="10" rx="5"/>
+    <rect x="1240" y="226" width="240" height="10" rx="5"/>
+    <rect x="1240" y="248" width="240" height="10" rx="5"/>
+    <rect x="1240" y="270" width="240" height="10" rx="5"/>
+    <rect x="1240" y="292" width="240" height="10" rx="5"/>
+    <rect x="1240" y="314" width="240" height="10" rx="5"/>
+  </g>
+</svg>

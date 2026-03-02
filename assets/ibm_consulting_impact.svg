@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f62fe" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#42be65" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8a3ffc" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f62fe" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#42be65" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8a3ffc" stop-opacity="0.75"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#0b0f14"/>
+  <rect x="90" y="90" width="1420" height="820" rx="36" fill="#0f131a" stroke="#2a2a2a"/>
+  <rect x="90" y="90" width="1420" height="820" rx="36" fill="url(#bg)" opacity="0.9"/>
+
+  <!-- team + client silhouettes -->
+  <g filter="url(#glow)" opacity="0.92" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="360" cy="420" r="46" opacity="0.60"/>
+    <path d="M290 600 C315 520, 335 495, 360 495 C385 495, 405 520, 430 600" opacity="0.40"/>
+
+    <circle cx="520" cy="420" r="46" opacity="0.55"/>
+    <path d="M450 600 C475 520, 495 495, 520 495 C545 495, 565 520, 590 600" opacity="0.35"/>
+
+    <circle cx="440" cy="350" r="38" opacity="0.35"/>
+    <path d="M385 520 C405 460, 420 440, 440 440 C460 440, 475 460, 495 520" opacity="0.25"/>
+  </g>
+
+  <!-- insight board -->
+  <g filter="url(#glow)" opacity="0.95">
+    <rect x="660" y="260" width="520" height="520" rx="30" fill="rgba(0,0,0,0.20)" stroke="rgba(255,255,255,0.12)"/>
+    <g opacity="0.75" stroke="#ffffff" stroke-opacity="0.20" stroke-width="4">
+      <line x1="710" y1="720" x2="1130" y2="720" stroke-linecap="round"/>
+      <line x1="710" y1="340" x2="710" y2="720" stroke-linecap="round"/>
+    </g>
+
+    <!-- bars -->
+    <g opacity="0.95">
+      <rect x="750" y="610" width="40" height="110" rx="10" fill="#0f62fe" opacity="0.70"/>
+      <rect x="810" y="560" width="40" height="160" rx="10" fill="#42be65" opacity="0.78"/>
+      <rect x="870" y="520" width="40" height="200" rx="10" fill="#0f62fe" opacity="0.85"/>
+      <rect x="930" y="590" width="40" height="130" rx="10" fill="#8a3ffc" opacity="0.60"/>
+      <rect x="990" y="500" width="40" height="220" rx="10" fill="#42be65" opacity="0.85"/>
+      <rect x="1050" y="545" width="40" height="175" rx="10" fill="#0f62fe" opacity="0.75"/>
+    </g>
+
+    <!-- line -->
+    <path d="M740 480 C820 430, 900 455, 980 400 S1080 370, 1120 350" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round"/>
+    <g fill="#ffffff" opacity="0.85">
+      <circle cx="740" cy="480" r="7"/><circle cx="820" cy="440" r="7"/><circle cx="900" cy="455" r="7"/><circle cx="980" cy="400" r="7"/><circle cx="1060" cy="380" r="7"/><circle cx="1120" cy="350" r="7"/>
+    </g>
+  </g>
+
+  <!-- impact target -->
+  <g filter="url(#glow)" opacity="0.95">
+    <circle cx="1320" cy="520" r="110" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.10)"/>
+    <circle cx="1320" cy="520" r="74" fill="none" stroke="url(#accent)" stroke-width="12" opacity="0.85"/>
+    <circle cx="1320" cy="520" r="38" fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="10"/>
+    <circle cx="1320" cy="520" r="10" fill="#ffffff" opacity="0.95"/>
+  </g>
+
+  <!-- connective path -->
+  <g filter="url(#glow)" opacity="0.80" stroke="url(#accent)" stroke-width="8" fill="none" stroke-linecap="round">
+    <path d="M590 520 C 650 520, 680 520, 660 520" />
+    <path d="M1180 520 C 1230 520, 1260 520, 1210 520" opacity="0.0"/>
+    <path d="M1180 520 C 1210 520, 1240 520, 1260 520" />
+  </g>
+
+  <!-- small check (decision) -->
+  <g filter="url(#glow)" opacity="0.95" stroke="url(#accent)" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1288 704 L1310 726 L1356 676"/>
+  </g>
+
+  <!-- IBM stripes hint -->
+  <g opacity="0.16" fill="#0f62fe">
+    <rect x="170" y="760" width="260" height="10" rx="5"/>
+    <rect x="170" y="782" width="260" height="10" rx="5"/>
+    <rect x="170" y="804" width="260" height="10" rx="5"/>
+    <rect x="170" y="826" width="260" height="10" rx="5"/>
+    <rect x="170" y="848" width="260" height="10" rx="5"/>
+    <rect x="170" y="870" width="260" height="10" rx="5"/>
+  </g>
+</svg>

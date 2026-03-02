@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f62fe" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#42be65" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8a3ffc" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="arc" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f62fe" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#42be65" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8a3ffc" stop-opacity="0.75"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#0b0f14"/>
+  <rect x="90" y="90" width="1420" height="820" rx="36" fill="#0f131a" stroke="#2a2a2a"/>
+  <rect x="90" y="90" width="1420" height="820" rx="36" fill="url(#bg)" opacity="0.9"/>
+
+  <!-- court (top-down simplified) -->
+  <g opacity="0.35" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round">
+    <rect x="250" y="260" width="1100" height="520" rx="20" opacity="0.55"/>
+    <line x1="800" y1="260" x2="800" y2="780" opacity="0.35"/>
+    <circle cx="420" cy="520" r="120" opacity="0.22"/>
+    <circle cx="1180" cy="520" r="120" opacity="0.22"/>
+    <path d="M420 400 C470 420, 470 620, 420 640" opacity="0.25"/>
+    <path d="M1180 400 C1130 420, 1130 620, 1180 640" opacity="0.25"/>
+  </g>
+
+  <!-- hoop (left) -->
+  <g filter="url(#glow)" opacity="0.95">
+    <rect x="300" y="420" width="20" height="200" rx="10" fill="#ffffff" opacity="0.25"/>
+    <rect x="330" y="390" width="110" height="150" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.60" stroke-width="8"/>
+    <circle cx="330" cy="560" r="38" fill="none" stroke="url(#arc)" stroke-width="12"/>
+    <path d="M308 582 C324 618, 336 618, 352 582" fill="none" stroke="#ffffff" stroke-opacity="0.40" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <!-- player (right) -->
+  <g filter="url(#glow)" opacity="0.85" fill="#ffffff">
+    <circle cx="1180" cy="610" r="22" opacity="0.75"/>
+    <path d="M1160 640 C1168 610, 1192 610, 1200 640 L1210 705 C1212 720, 1198 732, 1180 732 C1162 732, 1148 720, 1150 705 Z" opacity="0.35"/>
+    <path d="M1165 675 L1125 730" stroke="#ffffff" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round"/>
+    <path d="M1195 675 L1235 730" stroke="#ffffff" stroke-opacity="0.35" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- ball + trajectory -->
+  <g filter="url(#glow)">
+    <path d="M1180 590 C 980 300, 650 260, 330 560" fill="none" stroke="url(#arc)" stroke-width="10" stroke-linecap="round"/>
+    <circle cx="1180" cy="590" r="14" fill="#ffffff" opacity="0.95"/>
+    <circle cx="330" cy="560" r="14" fill="#ffffff" opacity="0.95"/>
+    <g opacity="0.35" fill="#ffffff">
+      <circle cx="1040" cy="410" r="6"/><circle cx="930" cy="340" r="6"/><circle cx="810" cy="300" r="6"/>
+      <circle cx="690" cy="300" r="6"/><circle cx="560" cy="340" r="6"/><circle cx="440" cy="430" r="6"/>
+    </g>
+  </g>
+
+  <!-- camera tripods -->
+  <g filter="url(#glow)" opacity="0.9" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- camera 1 -->
+    <g transform="translate(520 720)">
+      <rect x="-28" y="-58" width="56" height="42" rx="10" opacity="0.65"/>
+      <circle cx="0" cy="-38" r="10" opacity="0.75"/>
+      <path d="M0 -16 V70" opacity="0.55"/>
+      <path d="M0 18 L-38 90" opacity="0.45"/>
+      <path d="M0 18 L38 90" opacity="0.45"/>
+    </g>
+    <!-- camera 2 -->
+    <g transform="translate(1080 320)">
+      <rect x="-28" y="-58" width="56" height="42" rx="10" opacity="0.65"/>
+      <circle cx="0" cy="-38" r="10" opacity="0.75"/>
+      <path d="M0 -16 V70" opacity="0.55"/>
+      <path d="M0 18 L-38 90" opacity="0.45"/>
+      <path d="M0 18 L38 90" opacity="0.45"/>
+    </g>
+  </g>
+
+  <!-- observation rays -->
+  <g opacity="0.35" stroke="url(#arc)" stroke-width="5" stroke-linecap="round" filter="url(#glow)">
+    <path d="M520 720 L900 520" />
+    <path d="M1080 320 L900 520" />
+  </g>
+</svg>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f62fe" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#42be65" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#8a3ffc" stop-opacity="0.12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f62fe" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#42be65" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#8a3ffc" stop-opacity="0.75"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#0b0f14"/>
+  <rect x="90" y="90" width="1420" height="820" rx="36" fill="#0f131a" stroke="#2a2a2a"/>
+  <rect x="90" y="90" width="1420" height="820" rx="36" fill="url(#bg)" opacity="0.9"/>
+
+  <!-- dashboard window -->
+  <g filter="url(#glow)">
+    <rect x="220" y="200" width="1160" height="640" rx="30" fill="rgba(15,19,26,.78)" stroke="rgba(255,255,255,0.12)"/>
+    <rect x="220" y="200" width="1160" height="70" rx="30" fill="rgba(255,255,255,0.06)"/>
+    <circle cx="270" cy="235" r="8" fill="#ffffff" opacity="0.35"/>
+    <circle cx="295" cy="235" r="8" fill="#ffffff" opacity="0.22"/>
+    <circle cx="320" cy="235" r="8" fill="#ffffff" opacity="0.18"/>
+    <rect x="360" y="222" width="240" height="26" rx="13" fill="rgba(255,255,255,0.07)"/>
+  </g>
+
+  <!-- tiles -->
+  <g opacity="0.95" filter="url(#glow)">
+    <rect x="260" y="300" width="300" height="140" rx="22" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.10)"/>
+    <rect x="610" y="300" width="300" height="140" rx="22" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.10)"/>
+    <rect x="960" y="300" width="380" height="140" rx="22" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.10)"/>
+
+    <!-- mini sparklines -->
+    <path d="M290 405 C330 370, 380 395, 420 360 S510 370, 540 340" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+    <path d="M640 405 C680 385, 720 400, 760 375 S850 365, 890 350" fill="none" stroke="#ffffff" stroke-opacity="0.40" stroke-width="6" stroke-linecap="round"/>
+    <path d="M990 405 C1040 375, 1100 390, 1160 360 S1260 360, 1310 335" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round" opacity="0.85"/>
+  </g>
+
+  <!-- main charts -->
+  <g filter="url(#glow)">
+    <!-- bar chart area -->
+    <rect x="260" y="470" width="560" height="330" rx="26" fill="rgba(0,0,0,0.20)" stroke="rgba(255,255,255,0.10)"/>
+    <g opacity="0.70">
+      <line x1="300" y1="760" x2="780" y2="760" stroke="#ffffff" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round"/>
+      <line x1="300" y1="520" x2="300" y2="760" stroke="#ffffff" stroke-opacity="0.22" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g opacity="0.95">
+      <rect x="330" y="650" width="34" height="110" rx="10" fill="#0f62fe" opacity="0.65"/>
+      <rect x="385" y="610" width="34" height="150" rx="10" fill="#0f62fe" opacity="0.85"/>
+      <rect x="440" y="575" width="34" height="185" rx="10" fill="#42be65" opacity="0.80"/>
+      <rect x="495" y="600" width="34" height="160" rx="10" fill="#8a3ffc" opacity="0.65"/>
+      <rect x="550" y="540" width="34" height="220" rx="10" fill="#42be65" opacity="0.85"/>
+      <rect x="605" y="585" width="34" height="175" rx="10" fill="#0f62fe" opacity="0.70"/>
+      <rect x="660" y="625" width="34" height="135" rx="10" fill="#8a3ffc" opacity="0.55"/>
+      <rect x="715" y="560" width="34" height="200" rx="10" fill="#42be65" opacity="0.75"/>
+    </g>
+
+    <!-- line + nodes area -->
+    <rect x="850" y="470" width="490" height="330" rx="26" fill="rgba(0,0,0,0.20)" stroke="rgba(255,255,255,0.10)"/>
+    <g opacity="0.75" stroke="#ffffff" stroke-opacity="0.20" stroke-width="4">
+      <line x1="890" y1="760" x2="1300" y2="760" stroke-linecap="round"/>
+      <line x1="890" y1="520" x2="890" y2="760" stroke-linecap="round"/>
+    </g>
+    <path d="M900 720 C960 650, 1010 675, 1070 610 S1185 590, 1300 545" fill="none" stroke="url(#accent)" stroke-width="9" stroke-linecap="round"/>
+    <g fill="#ffffff" opacity="0.9">
+      <circle cx="900" cy="720" r="8"/><circle cx="980" cy="665" r="8"/><circle cx="1070" cy="610" r="8"/><circle cx="1175" cy="592" r="8"/><circle cx="1300" cy="545" r="8"/>
+    </g>
+  </g>
+
+  <!-- decision check -->
+  <g filter="url(#glow)" opacity="0.95" stroke="#ffffff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="1320" cy="805" r="48" opacity="0.55"/>
+    <path d="M1298 805 L1314 822 L1348 782" stroke="url(#accent)" stroke-width="14"/>
+  </g>
+</svg>
